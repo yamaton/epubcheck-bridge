@@ -20,7 +20,7 @@ Add the package to a project, then explicitly install its pinned EPUBCheck
 release:
 
 ```console
-uv add --dev epubcheck-bridge
+uv add --dev "epubcheck-bridge @ git+https://github.com/yamaton/epubcheck-bridge.git@v0.1.0"
 uv run epubcheck-install
 uv run epubcheck --version
 ```
