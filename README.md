@@ -137,3 +137,10 @@ uv run ruff format --check .
 uv run pytest -q
 uv build --no-sources
 ```
+
+## License
+
+The Python bridge is released under the
+[MIT License](https://github.com/yamaton/epubcheck-bridge/blob/main/LICENSE).
+The separately downloaded official EPUBCheck distribution is not part of this
+package and retains its own license.

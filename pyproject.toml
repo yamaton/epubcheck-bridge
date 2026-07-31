@@ -4,13 +4,28 @@ build-backend = "uv_build"
 
 [project]
 name = "epubcheck-bridge"
-version = "0.1.0"
+version = "0.1.1"
 description = "Install and run a pinned official EPUBCheck distribution from Python environments"
 readme = "README.md"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["epub", "epubcheck", "publishing", "validation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Text Processing :: Markup :: XML",
+    "Typing :: Typed",
+]
 dependencies = []
 
 [project.urls]
+Documentation = "https://github.com/yamaton/epubcheck-bridge#readme"
 Repository = "https://github.com/yamaton/epubcheck-bridge"
 Issues = "https://github.com/yamaton/epubcheck-bridge/issues"
 
